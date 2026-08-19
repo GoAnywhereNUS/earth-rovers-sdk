@@ -95,6 +95,10 @@ class BrowserService:
                     "--use-fake-ui-for-media-stream",
                     "--disable-application-cache",
                     "--disk-cache-size=0",
+                    "--enable-gpu",
+                    "--ignore-gpu-blocklist",
+                    "--use-gl=angle",
+                    "--use-angle=gl",
                 ],
             }
             executable_path = os.getenv("CHROME_EXECUTABLE_PATH") or None
